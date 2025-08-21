@@ -67,7 +67,7 @@ STEP 2: Modify `configs/train_configs/intra/0UBFC-rPPG_PHYSFFTFORMER.yaml`
 
 STEP 3: Run `python main.py --config_file configs/train_configs/intra/0UBFC-rPPG_PHYSFFTFORMER.yaml` 
 
-### Cross-dataset - Training on PURE and testing on UBFC-rPPG With RhythmFormer
+### Cross-dataset - Training on UBFC and testing on MPDD With PhysFFTFormer
 
 STEP 1: Download the MPDD raw data by asking the paper authors.
 
