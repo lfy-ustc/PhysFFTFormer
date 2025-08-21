@@ -1,24 +1,11 @@
 # PhysFFTFormer (ICME 2025)
-
-Official PyTorch implementation of the paper:  
-**"PhysFFTFormer: A Frequency Domain-based Vision Transformer for Efficient Remote Physiological Measurement"**,  
-accepted at **ICME 2025**.
-
+This is the official implementaion of paper **"PhysFFTFormer: A Frequency Domain-based Vision Transformer for Efficient Remote Physiological Measurement"**, which is accepted in **ICME 2025**.
 ---
 
-## 🔍 Introduction
-**Remote Photoplethysmography (rPPG)** is a non-contact technique for extracting physiological signals from facial videos.  
-Although Transformer-based architectures have shown strong potential for rPPG estimation due to their excellent long-range spatial-temporal modeling ability, they suffer from **high computational cost** and **limited feature diversity**.
-
-To address these challenges, we propose **PhysFFTFormer**, an end-to-end **Frequency Domain-based Vision Transformer** with several tailored innovations:
-
-- **Frequency-Domain Spatiotemporal Self-Attention (FD-SSA):** Efficiently captures spatial-temporal dependencies with reduced quadratic cost.  
-- **Frequency-Domain Discriminative Feed-Forward (FD-DFF):** Enhances frequency-aware feature learning.  
-- **Dual-Pathway Architecture:** Exploits both raw and differential video frames for rich and diverse feature representations.  
-- **Frequency-Domain Spatiotemporal Cross-Attention (FD-SCA):** Facilitates information exchange and complements features between the two pathways.  
-
-Extensive experiments on multiple benchmark datasets demonstrate that **PhysFFTFormer achieves state-of-the-art performance, robustness, and efficiency**, showing strong potential for real-world non-contact health monitoring.
-
+## 🔍 Abstract
+Remote Photoplethysmography (rPPG) is a non-contact technique for extracting physiological signals from facial videos. Recently, Transformer-based architectures have exhibited remarkable performance in rPPG estimation, owing to their excellent long-range spatial-temporal modeling capacities. However, challenges persist in applying Transformer-based rPPG methods, where quadratic computational costs and inadequate feature modeling diversity remain formidable. To address these challenges, we leverage the power of the Frequency Domain-based Vision Transformer and propose an end-to-end model PhysFFTFormer. Specifically, by integrating customized Frequency-Domain Spatiotemporal Self-Attention and Frequency-Domain Discriminative Feed-Forward modules, PhysFFTFormer efficiently captures spatial-temporal dependencies with reduced computational complexity. To extract rich and diverse feature representations, we design a dual-pathway architecture to utilize both raw and differential video frames. Furthermore, the Frequency-Domain Spatiotemporal Cross-Attention module is introduced to enhance information exchange and enable feature complementation between the two pathways. Extensive experiments on multiple benchmark datasets demonstrate PhysFFTFormer's state-of-the-art performance, robustness, and potential for real-world non-contact health monitoring.
+---
+## 📖 Overview
 <p align="center">
   <img src="./figures/model.png" width="80%">
 </p>
